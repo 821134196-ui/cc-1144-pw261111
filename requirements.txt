@@ -1,0 +1,5 @@
+# 节点维护控制器仅依赖 Python 标准库（argparse / csv / json / unittest /
+# xml.etree / dataclasses / random / math / pathlib ...），无需 pip 安装任何包。
+# 开发与验证环境：Python 3.11.2（Linux）；语法兼容 Python 3.10+。
+#
+# 如需显式校验解释器版本：python3 --version
